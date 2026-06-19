@@ -1,0 +1,9 @@
+id: 3
+name: "Acordeón Extensible de Madera"
+desc: "Rack extensible de madera con clavijas para colgar ropa, toallas o accesorios. Diseño plegable tipo acordeón."
+price: 2000
+color: "#6B4226"
+pattern: "accordion"
+image: "images/acordeon.jpg"
+badge: "Nuevo"
+badgeType: ""

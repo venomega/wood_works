@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> — Sobre Nosotros</title>
+<link href="3party/a.css" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link id="favicon" rel="icon" type="image/svg+xml" href="#">
+<script src="config.js"></script>
+<style>
+  .about-section {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 80px 40px;
+  }
+
+  .about-section h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: var(--charcoal);
+    margin-bottom: 12px;
+  }
+
+  .about-section .subtitle {
+    color: var(--muted);
+    font-size: 1rem;
+    margin-bottom: 48px;
+  }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  .about-card {
+    background: white;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    padding: 32px;
+    transition: transform 0.25s, box-shadow 0.25s;
+  }
+
+  .about-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px var(--shadow);
+  }
+
+  .about-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    color: var(--sienna);
+    margin-bottom: 12px;
+  }
+
+  .about-card p {
+    color: var(--muted);
+    font-size: 0.92rem;
+    line-height: 1.7;
+  }
+
+  .about-card .icon {
+    font-size: 2rem;
+    margin-bottom: 12px;
+    display: block;
+  }
+
+  .story {
+    margin-top: 60px;
+    padding: 40px;
+    background: var(--cream);
+    border-radius: 16px;
+    border: 1px solid var(--border);
+  }
+
+  .story h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    color: var(--charcoal);
+    margin-bottom: 16px;
+  }
+
+  .story p {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.8;
+    margin-bottom: 12px;
+  }
+
+  @media (max-width: 768px) {
+    .about-grid { grid-template-columns: 1fr; }
+    .about-section { padding: 40px 20px; }
+    .story { padding: 24px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div id="logoIcon"></div>
+    <a href="index.html" style="text-decoration:none;color:inherit;"><span id="logoName"></span></a>
+  </div>
+
+  <nav>
+    <a href="index.html#productos">Colección</a>
+    <a href="about.html">Sobre nosotros</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+</header>
+
+<section class="about-section">
+  <h1>Sobre Nosotros</h1>
+  <p class="subtitle">Conoce la historia y el corazón detrás de cada pieza de madera</p>
+
+  <div class="about-grid">
+    <div class="about-card">
+      <span class="icon">🪵</span>
+      <h3>Hecho a Mano</h3>
+      <p>Cada pieza es elaborada una por una con técnicas artesanales. No hay dos iguales, porque cada una lleva la huella única de quien la creó.</p>
+    </div>
+    <div class="about-card">
+      <span class="icon">🌳</span>
+      <h3>Maderas Naturales</h3>
+      <p>Trabajamos con maderas de origen local, seleccionadas por su calidad, durabilidad y belleza natural. Cada pieza realza la veta de la madera.</p>
+    </div>
+    <div class="about-card">
+      <span class="icon">🤝</span>
+      <h3>Comercio Justo</h3>
+      <p>Apoyamos a artesanos locales, pagando un precio justo por su trabajo y preservando el oficio de la ebanistería tradicional.</p>
+    </div>
+    <div class="about-card">
+      <span class="icon">♻️</span>
+      <h3>Sostenibilidad</h3>
+      <p>Utilizamos maderas de provenencia controlada y acabados ecológicos. Cuidamos el planeta tanto como nuestras artesanías.</p>
+    </div>
+  </div>
+
+  <div class="story">
+    <h2>Nuestra Historia</h2>
+    <p>Nació de la pasión por la madera y el deseo de crear artesanías funcionales para el hogar. Lo que empezó como un pequeño taller de ebanistería, pronto se convirtió en una tienda que conecta a artesanos con personas que valoran lo hecho a mano.</p>
+    <p>Cada pieza que llega a tus manos ha pasado por horas de dedicación: desde la selección de la madera hasta el último acabado de barniz. Creemos en el arte de lo manual, en piezas que duran años y en la belleza de los materiales naturales.</p>
+    <p>Hoy trabajamos con artesanos de La Habana, personas que mantienen vivo el oficio de trabajar la madera. Cada compra no solo te da un producto único, sino que apoya a una comunidad entera.</p>
+  </div>
+</section>
+
+<footer>
+  <p><strong><span id="footerName"></span></strong> — <span id="footerTagline">Artesanías de Madera</span></p>
+  <p style="margin-top:8px">Todos los productos son elaborados a mano con maderas naturales 🪵</p>
+</footer>
+
+<script>
+  CONFIG.applyTheme();
+  CONFIG.applyLogo();
+  CONFIG.applyFavicon();
+  document.title = CONFIG.store.name + ' — Sobre Nosotros';
+  document.getElementById('logoName').textContent = CONFIG.store.name;
+  document.getElementById('footerName').textContent = CONFIG.store.name;
+  document.getElementById('footerTagline').textContent = CONFIG.store.tagline;
+</script>
+</body>
+</html>
